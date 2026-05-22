@@ -6,14 +6,14 @@ using namespace std;
 
 int main() {
 	string answer;
-	cout << "¬˚ ıÓÚËÚÂ ÛÍ‡Á‡Ú¸ Ì‡˜‡Î¸ÌÓÂ ÁÌ‡˜ÂÌËÂ Ò˜ÂÚ˜ËÍ‡? ¬‚Â‰ËÚÂ ‰‡ ËÎË ÌÂÚ: ";
+	cout << "–í—ã —Ö–æ—Ç–∏—Ç–µ —É–∫–∞–∑–∞—Ç—å –Ω–∞—á–∞–ª—å–Ω–æ–µ –∑–Ω–∞—á–µ–Ω–∏–µ —Å—á–µ—Ç—á–∏–∫–∞? –í–≤–µ–¥–∏—Ç–µ –¥–∞ –∏–ª–∏ –Ω–µ—Ç: ";
 	cin >> answer;
 
 	Counter* counter;
 
-	if (answer == "‰‡") {
+	if (answer == "–¥–∞") {
 		int initialValue;
-		cout << "¬‚Â‰ËÚÂ Ì‡˜‡Î¸ÌÓÂ ÁÌ‡˜ÂÌËÂ Ò˜ÂÚ˜ËÍ‡: ";
+		cout << "–í–≤–µ–¥–∏—Ç–µ –Ω–∞—á–∞–ª—å–Ω–æ–µ –∑–Ω–∞—á–µ–Ω–∏–µ —Å—á–µ—Ç—á–∏–∫–∞: ";
 		cin >> initialValue;
 		counter = new Counter(initialValue);
 	}
@@ -23,7 +23,7 @@ int main() {
 
 	char command;
 	while (true) {
-		cout << "¬‚Â‰ËÚÂ ÍÓÏ‡Ì‰Û ('+', '-', '=' ËÎË 'x'): ";
+		cout << "–í–≤–µ–¥–∏—Ç–µ –∫–æ–º–∞–Ω–¥—É ('+', '-', '=' –∏–ª–∏ 'x'): ";
 		cin >> command;
 
 		switch (command)
@@ -38,11 +38,11 @@ int main() {
 			cout << counter->getValue() << endl;
 			break;
 		case 'x':
-			cout << "ƒÓ Ò‚Ë‰‡ÌËˇ!" << endl;
+			cout << "–î–æ —Å–≤–∏–¥–∞–Ω–∏—è!" << endl;
 			delete counter;
 			return 0;
 		default:
-			cout << "ÕÂ‚ÂÌ‡ˇ ÍÓÏ‡Ì‰‡!" << endl;
+			cout << "–ù–µ–≤–µ—Ä–Ω–∞—è –∫–æ–º–∞–Ω–¥–∞!" << endl;
 			break;
 		}
 	}
